@@ -24,6 +24,5 @@ public class customerController {
     public void btnLoginAction(ActionEvent actionEvent) {
         checkLogins();
 
-
     }
 }
